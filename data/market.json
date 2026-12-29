@@ -2,53 +2,53 @@
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
   "indexes": {
-    "status": "stale",
-    "updated_at": "2026-12-29T10:33:04+08:00",
-    "checked_at": "2026-12-29T15:37:10+08:00",
+    "status": "ok",
+    "updated_at": "2026-12-29T16:22:27+08:00",
+    "checked_at": "2026-12-29T16:22:27+08:00",
     "data": [
       {
         "name": "上证指数",
         "code": "sh000001",
-        "latest": 3557.2458,
-        "change_pct": 0.101,
-        "change": 3.576,
-        "amount_yuan": 220509072747.0,
+        "latest": 3562.5017,
+        "change_pct": 0.249,
+        "change": 8.832,
+        "amount_yuan": 528167810588.0,
         "source": "新浪财经指数行情"
       },
       {
         "name": "深证成指",
         "code": "sz399001",
-        "latest": 10304.38,
-        "change_pct": 0.287,
-        "change": 29.502,
-        "amount_yuan": 292780355704.0,
+        "latest": 10317.806,
+        "change_pct": 0.418,
+        "change": 42.928,
+        "amount_yuan": 636392319254.0,
         "source": "新浪财经指数行情"
       },
       {
         "name": "创业板指",
         "code": "sz399006",
-        "latest": 2204.943,
-        "change_pct": 0.48,
-        "change": 10.54,
-        "amount_yuan": 124749384135.0,
+        "latest": 2199.484,
+        "change_pct": 0.232,
+        "change": 5.081,
+        "amount_yuan": 282584269960.0,
         "source": "新浪财经指数行情"
       },
       {
         "name": "沪深300",
         "code": "sh000300",
-        "latest": 3912.8473,
-        "change_pct": 0.33,
-        "change": 12.889,
-        "amount_yuan": 125068683453.0,
+        "latest": 3912.0072,
+        "change_pct": 0.309,
+        "change": 12.048,
+        "amount_yuan": 323517023922.0,
         "source": "新浪财经指数行情"
       }
     ],
-    "error": "HTTPConnectionPool(host='vip.stock.finance.sina.com.cn', port=80): Read timed out. (read timeout=60)"
+    "error": null
   },
   "breadth": {
     "status": "ok",
-    "updated_at": "2026-12-29T15:38:14+08:00",
-    "checked_at": "2026-12-29T15:38:14+08:00",
+    "updated_at": "2026-12-29T16:22:31+08:00",
+    "checked_at": "2026-12-29T16:22:31+08:00",
     "data": {
       "scope": "沪深主板（剔除ST及退市风险名称）",
       "stocks_count": 3052,
@@ -179,8 +179,8 @@
   },
   "sectors": {
     "status": "ok",
-    "updated_at": "2026-12-29T15:38:36+08:00",
-    "checked_at": "2026-12-29T15:38:36+08:00",
+    "updated_at": "2026-12-29T16:22:51+08:00",
+    "checked_at": "2026-12-29T16:22:51+08:00",
     "data": {
       "source": "新浪财经行业板块",
       "method": "按板块涨跌幅排序；非全市场资金净流入排名",
@@ -333,11 +333,18 @@
   },
   "news": {
     "status": "ok",
-    "updated_at": "2026-12-29T15:38:37+08:00",
-    "checked_at": "2026-12-29T15:38:37+08:00",
+    "updated_at": "2026-12-29T16:22:51+08:00",
+    "checked_at": "2026-12-29T16:22:51+08:00",
     "data": {
       "source": "公开RSS订阅",
       "items": [
+        {
+          "title": "全球@中国|2026年国际视野下的中国经济三大亮点：高科技产业蕴藏巨大机遇",
+          "summary": "海外网12月29日电 “对于外国投资者而言，中国高科技产业蕴藏着巨大的机遇。”岁末之际，从人工智能形成新增长引擎、免签政策扩容带动入境旅游升温，再到清洁技术出口领跑全球减排，中国经济亮眼成绩成为国际舆论焦点，更为世界带来信心与希望。",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756562.shtml",
+          "published_at": "2026-12-29T15:45+08:00",
+          "source": "中国新闻网财经"
+        },
         {
           "title": "国家统计局：2025年全国数字经济核心产业增加值占GDP比重为11.0%",
           "summary": "中新网12月29日电 据国家统计局网站消息，经核算，2025年全国数字经济核心产业增加值为153423亿元，占国内生产总值(GDP)的比重为11.0%。",
@@ -379,20 +386,6 @@
           "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756508.shtml",
           "published_at": "2026-12-29T13:11+08:00",
           "source": "中国新闻网财经"
-        },
-        {
-          "title": "A股午评：科技爆发日，三大指数集体收涨，超3400只个股飘红",
-          "summary": "A股午评：科技爆发日，三大指数集体收涨，超3400只个股飘红；网络安全概念走强，通信设备、半导体大涨；锂电池、煤炭、房地产下跌",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756483.shtml",
-          "published_at": "2026-12-29T11:40+08:00",
-          "source": "中国新闻网财经"
-        },
-        {
-          "title": "智能穿戴消费升温，南昌如何抢占新赛道？",
-          "summary": "中新网南昌12月29日电 (朱莹)智能手表监测睡眠，AI眼镜完成导航、翻译和拍照，柔性传感器织入服装，外骨骼助力老人行走……在近日举行的2026中国(南昌)智能穿戴产业对接活动及同期举办的智能经济展示体验活动上，穿戴设备正在突破传统消费电子的边界，向医疗健康、养老照护、工业生产等更多场景延伸。",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756473.shtml",
-          "published_at": "2026-12-29T11:24+08:00",
-          "source": "中国新闻网财经"
         }
       ],
       "errors": []
@@ -400,5 +393,5 @@
     "error": null
   },
   "disclaimer": "数据来自免费公共接口与RSS，可能延迟、限流或中断。失败时保留上次成功快照并标记过期；不构成投资建议。",
-  "generated_at": "2026-12-29T15:38:37+08:00"
+  "generated_at": "2026-12-29T16:22:52+08:00"
 }
