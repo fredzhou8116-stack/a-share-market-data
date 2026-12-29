@@ -1,89 +1,89 @@
 {
-  "generated_at": "2026-12-29T10:18:04+08:00",
+  "generated_at": "2026-12-29T10:47:44+08:00",
   "workflow_runs": [
+    {
+      "name": "A股盯盘网站数据更新",
+      "status": "pending",
+      "conclusion": "",
+      "created_at": "2026-12-29T02:46:56Z",
+      "html_url": "https://github.com/fredzhou8116-stack/a-share-ai-picker/actions/runs/52435732293"
+    },
     {
       "name": "A股盯盘网站数据更新",
       "status": "in_progress",
       "conclusion": "",
-      "created_at": "2026-12-29T02:16:14Z",
-      "html_url": "https://github.com/fredzhou8116-stack/a-share-ai-picker/actions/runs/52431722939"
+      "created_at": "2026-12-29T02:46:21Z",
+      "html_url": "https://github.com/fredzhou8116-stack/a-share-ai-picker/actions/runs/52435665013"
+    },
+    {
+      "name": "A股AI自动选股系统",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-12-29T02:46:21Z",
+      "html_url": "https://github.com/fredzhou8116-stack/a-share-ai-picker/actions/runs/52435664961"
+    },
+    {
+      "name": "A股盯盘网站数据更新",
+      "status": "completed",
+      "conclusion": "skipped",
+      "created_at": "2026-12-29T02:32:54Z",
+      "html_url": "https://github.com/fredzhou8116-stack/a-share-ai-picker/actions/runs/52433917636"
+    },
+    {
+      "name": "A股盯盘网站数据更新",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "created_at": "2026-12-29T02:32:51Z",
+      "html_url": "https://github.com/fredzhou8116-stack/a-share-ai-picker/actions/runs/52433911257"
+    },
+    {
+      "name": "A股AI自动选股系统",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "created_at": "2026-12-29T02:32:51Z",
+      "html_url": "https://github.com/fredzhou8116-stack/a-share-ai-picker/actions/runs/52433910388"
+    },
+    {
+      "name": "A股盯盘网站数据更新",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "created_at": "2026-12-29T02:32:48Z",
+      "html_url": "https://github.com/fredzhou8116-stack/a-share-ai-picker/actions/runs/52433904557"
+    },
+    {
+      "name": "A股盯盘网站数据更新",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "created_at": "2026-12-29T02:32:46Z",
+      "html_url": "https://github.com/fredzhou8116-stack/a-share-ai-picker/actions/runs/52433897898"
+    },
+    {
+      "name": "A股AI自动选股系统",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "created_at": "2026-12-29T02:32:46Z",
+      "html_url": "https://github.com/fredzhou8116-stack/a-share-ai-picker/actions/runs/52433897889"
     },
     {
       "name": "A股盯盘网站数据更新",
       "status": "completed",
       "conclusion": "success",
-      "created_at": "2026-12-29T02:11:50Z",
-      "html_url": "https://github.com/fredzhou8116-stack/a-share-ai-picker/actions/runs/52431143814"
+      "created_at": "2026-12-29T02:32:39Z",
+      "html_url": "https://github.com/fredzhou8116-stack/a-share-ai-picker/actions/runs/52433882720"
     },
     {
       "name": "A股AI自动选股系统",
       "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-29T02:11:50Z",
-      "html_url": "https://github.com/fredzhou8116-stack/a-share-ai-picker/actions/runs/52431143796"
+      "conclusion": "cancelled",
+      "created_at": "2026-12-29T02:32:39Z",
+      "html_url": "https://github.com/fredzhou8116-stack/a-share-ai-picker/actions/runs/52433882690"
     },
     {
-      "name": "A股独立五策略研究测试",
+      "name": "A股盯盘网站数据更新",
       "status": "completed",
       "conclusion": "success",
-      "created_at": "2026-12-29T02:09:47Z",
-      "html_url": "https://github.com/fredzhou8116-stack/a-share-ai-picker/actions/runs/52430870295"
-    },
-    {
-      "name": "A股独立五策略研究测试",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-29T02:09:42Z",
-      "html_url": "https://github.com/fredzhou8116-stack/a-share-ai-picker/actions/runs/52430858919"
-    },
-    {
-      "name": "A股智能盯盘台整合预览包",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-29T02:09:41Z",
-      "html_url": "https://github.com/fredzhou8116-stack/a-share-ai-picker/actions/runs/52430857343"
-    },
-    {
-      "name": "A股独立五策略研究测试",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-29T02:09:35Z",
-      "html_url": "https://github.com/fredzhou8116-stack/a-share-ai-picker/actions/runs/52430846022"
-    },
-    {
-      "name": "A股智能盯盘台整合预览包",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-29T02:09:33Z",
-      "html_url": "https://github.com/fredzhou8116-stack/a-share-ai-picker/actions/runs/52430840164"
-    },
-    {
-      "name": "A股独立五策略研究测试",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-29T02:09:33Z",
-      "html_url": "https://github.com/fredzhou8116-stack/a-share-ai-picker/actions/runs/52430839983"
-    },
-    {
-      "name": "A股独立五策略研究测试",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-29T02:05:21Z",
-      "html_url": "https://github.com/fredzhou8116-stack/a-share-ai-picker/actions/runs/52430288703"
-    },
-    {
-      "name": "A股独立五策略研究测试",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-29T02:05:18Z",
-      "html_url": "https://github.com/fredzhou8116-stack/a-share-ai-picker/actions/runs/52430282209"
-    },
-    {
-      "name": "A股智能盯盘台整合预览包",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-12-29T02:05:18Z",
-      "html_url": "https://github.com/fredzhou8116-stack/a-share-ai-picker/actions/runs/52430282062"
+      "created_at": "2026-12-29T02:16:14Z",
+      "html_url": "https://github.com/fredzhou8116-stack/a-share-ai-picker/actions/runs/52431722939"
     }
   ],
   "report_date": "2026-12-29",

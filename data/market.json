@@ -2,116 +2,116 @@
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
   "indexes": {
-    "status": "ok",
-    "updated_at": "2026-12-29T10:17:36+08:00",
-    "checked_at": "2026-12-29T10:17:36+08:00",
+    "status": "stale",
+    "updated_at": "2026-12-29T10:33:04+08:00",
+    "checked_at": "2026-12-29T10:47:17+08:00",
     "data": [
       {
         "name": "上证指数",
         "code": "sh000001",
-        "latest": 3549.4076,
-        "change_pct": -0.12,
-        "change": -4.262,
-        "amount_yuan": 186975851553.0,
+        "latest": 3557.2458,
+        "change_pct": 0.101,
+        "change": 3.576,
+        "amount_yuan": 220509072747.0,
         "source": "新浪财经指数行情"
       },
       {
         "name": "深证成指",
         "code": "sz399001",
-        "latest": 10249.581,
-        "change_pct": -0.246,
-        "change": -25.297,
-        "amount_yuan": 249793991064.0,
+        "latest": 10304.38,
+        "change_pct": 0.287,
+        "change": 29.502,
+        "amount_yuan": 292780355704.0,
         "source": "新浪财经指数行情"
       },
       {
         "name": "创业板指",
         "code": "sz399006",
-        "latest": 2185.178,
-        "change_pct": -0.42,
-        "change": -9.225,
-        "amount_yuan": 104507025814.0,
+        "latest": 2204.943,
+        "change_pct": 0.48,
+        "change": 10.54,
+        "amount_yuan": 124749384135.0,
         "source": "新浪财经指数行情"
       },
       {
         "name": "沪深300",
         "code": "sh000300",
-        "latest": 3899.9223,
-        "change_pct": -0.001,
-        "change": -0.036,
-        "amount_yuan": 102280963378.0,
+        "latest": 3912.8473,
+        "change_pct": 0.33,
+        "change": 12.889,
+        "amount_yuan": 125068683453.0,
         "source": "新浪财经指数行情"
       }
     ],
-    "error": null
+    "error": "无法解析上游返回的数据：Expecting value: line 1 column 1 (char 0)；附近内容：''"
   },
   "breadth": {
     "status": "ok",
-    "updated_at": "2026-12-29T10:17:41+08:00",
-    "checked_at": "2026-12-29T10:17:41+08:00",
+    "updated_at": "2026-12-29T10:47:18+08:00",
+    "checked_at": "2026-12-29T10:47:18+08:00",
     "data": {
       "scope": "沪深主板（剔除ST及退市风险名称）",
-      "stocks_count": 3048,
-      "gainers": 748,
-      "losers": 2192,
-      "flat": 108,
-      "amount_yuan": 270933760000.0,
+      "stocks_count": 3051,
+      "gainers": 1279,
+      "losers": 1672,
+      "flat": 100,
+      "amount_yuan": 352102630000.0,
       "top_gainers": [
         {
           "code": "002593",
           "name": "日上集团",
           "change_pct": 10.14,
           "last": 3.91,
-          "turnover_yuan": 92020000.0
+          "turnover_yuan": 169260000.0
         },
         {
           "code": "600706",
           "name": "曲江文旅",
           "change_pct": 10.09,
           "last": 6.22,
-          "turnover_yuan": 101390000.0
+          "turnover_yuan": 104780000.0
+        },
+        {
+          "code": "000590",
+          "name": "古汉医药",
+          "change_pct": 10.04,
+          "last": 7.34,
+          "turnover_yuan": 39160000.0
+        },
+        {
+          "code": "603496",
+          "name": "恒为科技",
+          "change_pct": 10.03,
+          "last": 21.29,
+          "turnover_yuan": 331320000.0
         },
         {
           "code": "000721",
           "name": "西安饮食",
           "change_pct": 10.03,
           "last": 8.67,
-          "turnover_yuan": 837490000.0
+          "turnover_yuan": 842400000.0
         },
         {
           "code": "603169",
           "name": "兰石重装",
           "change_pct": 10.03,
           "last": 6.91,
-          "turnover_yuan": 964220000.0
+          "turnover_yuan": 992060000.0
         },
         {
           "code": "002048",
           "name": "宁波华翔",
           "change_pct": 10.02,
           "last": 21.31,
-          "turnover_yuan": 621490000.0
-        },
-        {
-          "code": "002935",
-          "name": "天奥电子",
-          "change_pct": 10.02,
-          "last": 15.59,
-          "turnover_yuan": 243430000.0
+          "turnover_yuan": 636210000.0
         },
         {
           "code": "003016",
           "name": "欣贺股份",
           "change_pct": 10.02,
           "last": 6.92,
-          "turnover_yuan": 155920000.0
-        },
-        {
-          "code": "002439",
-          "name": "启明星辰",
-          "change_pct": 10.0,
-          "last": 19.36,
-          "turnover_yuan": 1456740000.0
+          "turnover_yuan": 157200000.0
         }
       ],
       "top_losers": [
@@ -120,56 +120,56 @@
           "name": "荣盛发展",
           "change_pct": -10.81,
           "last": 0.33,
-          "turnover_yuan": 850000.0
+          "turnover_yuan": 970000.0
         },
         {
           "code": "600567",
           "name": "山鹰国际",
           "change_pct": -10.64,
           "last": 0.42,
-          "turnover_yuan": 1120000.0
+          "turnover_yuan": 1240000.0
         },
         {
           "code": "600157",
           "name": "永泰能源",
           "change_pct": -10.38,
           "last": 0.95,
-          "turnover_yuan": 871040000.0
+          "turnover_yuan": 899630000.0
         },
         {
           "code": "000564",
           "name": "供销大集",
           "change_pct": -10.34,
           "last": 1.04,
-          "turnover_yuan": 284540000.0
+          "turnover_yuan": 297200000.0
         },
         {
           "code": "000980",
           "name": "众泰汽车",
           "change_pct": -10.34,
           "last": 1.04,
-          "turnover_yuan": 127760000.0
+          "turnover_yuan": 132120000.0
         },
         {
           "code": "000882",
           "name": "华联股份",
           "change_pct": -10.34,
           "last": 1.04,
-          "turnover_yuan": 48070000.0
+          "turnover_yuan": 50540000.0
         },
         {
           "code": "002681",
           "name": "奋达科技",
           "change_pct": -10.05,
           "last": 3.94,
-          "turnover_yuan": 69620000.0
+          "turnover_yuan": 72790000.0
         },
         {
           "code": "002405",
           "name": "四维图新",
           "change_pct": -10.04,
           "last": 4.66,
-          "turnover_yuan": 106880000.0
+          "turnover_yuan": 116350000.0
         }
       ],
       "source": "腾讯证券A股行情快照",
@@ -178,163 +178,163 @@
     "error": null
   },
   "sectors": {
-    "status": "stale",
-    "updated_at": "2026-12-29T10:17:02+08:00",
-    "checked_at": "2026-12-29T10:18:03+08:00",
+    "status": "ok",
+    "updated_at": "2026-12-29T10:47:43+08:00",
+    "checked_at": "2026-12-29T10:47:43+08:00",
     "data": {
       "source": "新浪财经行业板块",
       "method": "按板块涨跌幅排序；非全市场资金净流入排名",
       "leaders": [
         {
+          "name": "电子信息",
+          "change_pct": 2.3672059400354,
+          "amount_raw": 65578381998.0,
+          "leader": "飞天诚信",
+          "leader_change_pct": 13.205
+        },
+        {
           "name": "酒店旅游",
-          "change_pct": 1.2130360945629,
-          "amount_raw": 3622171458.0,
+          "change_pct": 1.2346011806885,
+          "amount_raw": 4286461629.0,
           "leader": "曲江文旅",
           "leader_change_pct": 10.089
         },
         {
-          "name": "电子信息",
-          "change_pct": 1.1395619292728,
-          "amount_raw": 48991273549.0,
-          "leader": "*ST赛为",
-          "leader_change_pct": 15.217
+          "name": "汽车制造",
+          "change_pct": 1.1876297741144,
+          "amount_raw": 14386281007.0,
+          "leader": "精锻科技",
+          "leader_change_pct": 12.327
         },
         {
-          "name": "汽车制造",
-          "change_pct": 1.0248222487888,
-          "amount_raw": 11154358085.0,
-          "leader": "精锻科技",
-          "leader_change_pct": 12.816
+          "name": "塑料制品",
+          "change_pct": 1.1338415516742,
+          "amount_raw": 1910810024.0,
+          "leader": "王子新材",
+          "leader_change_pct": 10.02
         },
         {
           "name": "机械行业",
-          "change_pct": 0.39755269773368,
-          "amount_raw": 24615627136.0,
+          "change_pct": 1.0021082919774,
+          "amount_raw": 32520087405.0,
           "leader": "兰石重装",
           "leader_change_pct": 10.032
         },
         {
-          "name": "塑料制品",
-          "change_pct": 0.27019202933513,
-          "amount_raw": 1388690271.0,
-          "leader": "国机通用",
-          "leader_change_pct": 6.715
-        },
-        {
           "name": "综合行业",
-          "change_pct": 0.22343372955581,
-          "amount_raw": 820750775.0,
-          "leader": "ST复华",
-          "leader_change_pct": 4.27
+          "change_pct": 0.67030118866744,
+          "amount_raw": 1059766253.0,
+          "leader": "国安股份",
+          "leader_change_pct": 5.286
         },
         {
           "name": "印刷包装",
-          "change_pct": 0.17409470752089,
-          "amount_raw": 895406568.0,
+          "change_pct": 0.63834726090993,
+          "amount_raw": 1185051961.0,
           "leader": "东港股份",
-          "leader_change_pct": 3.333
+          "leader_change_pct": 3.485
         },
         {
-          "name": "金融行业",
-          "change_pct": 0.15132194168154,
-          "amount_raw": 9425956745.0,
-          "leader": "宁波银行",
-          "leader_change_pct": 1.943
+          "name": "电子器件",
+          "change_pct": 0.57852120570582,
+          "amount_raw": 32449091831.0,
+          "leader": "国民技术",
+          "leader_change_pct": 6.595
         },
         {
-          "name": "酿酒行业",
-          "change_pct": 0.14819118346658,
-          "amount_raw": 2561215740.0,
-          "leader": "兰州黄河",
-          "leader_change_pct": 2.234
+          "name": "摩托车",
+          "change_pct": 0.41221374045802,
+          "amount_raw": 644409520.0,
+          "leader": "电科芯片",
+          "leader_change_pct": 2.639
         },
         {
-          "name": "船舶制造",
-          "change_pct": 0.11074197120709,
-          "amount_raw": 525649169.0,
-          "leader": "ST亚光",
-          "leader_change_pct": 0.962
+          "name": "仪器仪表",
+          "change_pct": 0.41007615700059,
+          "amount_raw": 7714503880.0,
+          "leader": "证通电子",
+          "leader_change_pct": 10.0
         }
       ],
       "laggards": [
         {
-          "name": "有色金属",
-          "change_pct": -1.6994578790278,
-          "amount_raw": 10208682155.0,
-          "leader": "ST万邦",
-          "leader_change_pct": 1.224
-        },
-        {
-          "name": "电器行业",
-          "change_pct": -1.3716186320431,
-          "amount_raw": 5407850998.0,
-          "leader": "宁波东力",
-          "leader_change_pct": 4.967
-        },
-        {
           "name": "水泥行业",
-          "change_pct": -1.3618246235607,
-          "amount_raw": 703945731.0,
-          "leader": "ST天山",
-          "leader_change_pct": 1.087
+          "change_pct": -1.2843224092117,
+          "amount_raw": 925018212.0,
+          "leader": "福建水泥",
+          "leader_change_pct": 2.005
         },
         {
-          "name": "玻璃行业",
-          "change_pct": -1.3233524929822,
-          "amount_raw": 1351626644.0,
-          "leader": "*ST华鹏",
-          "leader_change_pct": 2.371
+          "name": "家具行业",
+          "change_pct": -1.2735357084042,
+          "amount_raw": 672031264.0,
+          "leader": "永艺股份",
+          "leader_change_pct": 2.91
+        },
+        {
+          "name": "有色金属",
+          "change_pct": -1.1776410631256,
+          "amount_raw": 13005201979.0,
+          "leader": "富邦新材",
+          "leader_change_pct": 2.553
+        },
+        {
+          "name": "农药化肥",
+          "change_pct": -1.0373122774423,
+          "amount_raw": 3067804600.0,
+          "leader": "国发股份",
+          "leader_change_pct": 3.073
+        },
+        {
+          "name": "煤炭行业",
+          "change_pct": -0.99190123196243,
+          "amount_raw": 5503485670.0,
+          "leader": "神州数码",
+          "leader_change_pct": 3.435
+        },
+        {
+          "name": "纺织机械",
+          "change_pct": -0.99030762747577,
+          "amount_raw": 314489301.0,
+          "leader": "三联虹普",
+          "leader_change_pct": 0.67
+        },
+        {
+          "name": "电力行业",
+          "change_pct": -0.91455803926018,
+          "amount_raw": 5053536695.0,
+          "leader": "国网信通",
+          "leader_change_pct": 0.989
+        },
+        {
+          "name": "陶瓷行业",
+          "change_pct": -0.86569379173881,
+          "amount_raw": 508406230.0,
+          "leader": "悦心健康",
+          "leader_change_pct": 0.88
         },
         {
           "name": "房地产",
-          "change_pct": -1.298126270453,
-          "amount_raw": 4800826480.0,
+          "change_pct": -0.82919073399481,
+          "amount_raw": 6229875497.0,
           "leader": "天地源",
           "leader_change_pct": 9.843
         },
         {
-          "name": "化工行业",
-          "change_pct": -1.286593921997,
-          "amount_raw": 8766895877.0,
-          "leader": "乐凯胶片",
-          "leader_change_pct": 6.863
-        },
-        {
-          "name": "家具行业",
-          "change_pct": -1.2296206839765,
-          "amount_raw": 482895431.0,
-          "leader": "ST美克",
-          "leader_change_pct": 3.361
-        },
-        {
-          "name": "食品行业",
-          "change_pct": -1.154904103395,
-          "amount_raw": 2831229024.0,
-          "leader": "ST加加",
-          "leader_change_pct": 6.548
-        },
-        {
-          "name": "农药化肥",
-          "change_pct": -1.1508489446251,
-          "amount_raw": 2395508326.0,
-          "leader": "国发股份",
-          "leader_change_pct": 1.397
-        },
-        {
-          "name": "纺织机械",
-          "change_pct": -1.1378002528445,
-          "amount_raw": 260713359.0,
-          "leader": "方正电机",
-          "leader_change_pct": 0.821
+          "name": "供水供气",
+          "change_pct": -0.82352941176471,
+          "amount_raw": 918983912.0,
+          "leader": "ST金鸿",
+          "leader_change_pct": 3.101
         }
       ]
     },
-    "error": "Expecting value: line 1 column 1 (char 0)"
+    "error": null
   },
   "news": {
     "status": "ok",
-    "updated_at": "2026-12-29T10:18:03+08:00",
-    "checked_at": "2026-12-29T10:18:03+08:00",
+    "updated_at": "2026-12-29T10:47:44+08:00",
+    "checked_at": "2026-12-29T10:47:44+08:00",
     "data": {
       "source": "公开RSS订阅",
       "items": [
@@ -386,13 +386,6 @@
           "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756282.shtml",
           "published_at": "2026-12-28T21:44+08:00",
           "source": "中国新闻网财经"
-        },
-        {
-          "title": "2025年中国版权产业增加值占GDP的7.48%",
-          "summary": "中新社北京12月28日电 中国国家版权局指导中国新闻出版研究院日前完成“2025年中国版权产业经济贡献”的调研报告。调研显示：2025年，中国版权产业的行业增加值为10.49万亿元(人民币，下同)，同比增长4.22%；占GDP的比重为7.48%，比上年提高0.02个百分点。其中，核心版权产业的行业增加值为6.65万亿元，同比增长4.53%，占GDP的比重为4.75%。版权产业在国民经济中的地位稳步提升。",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756229.shtml",
-          "published_at": "2026-12-28T21:27+08:00",
-          "source": "中国新闻网财经"
         }
       ],
       "errors": []
@@ -400,5 +393,5 @@
     "error": null
   },
   "disclaimer": "数据来自免费公共接口与RSS，可能延迟、限流或中断。失败时保留上次成功快照并标记过期；不构成投资建议。",
-  "generated_at": "2026-12-29T10:18:04+08:00"
+  "generated_at": "2026-12-29T10:47:44+08:00"
 }
