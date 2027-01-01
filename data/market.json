@@ -3,8 +3,8 @@
   "timezone": "Asia/Shanghai",
   "indexes": {
     "status": "ok",
-    "updated_at": "2027-01-01T12:33:54+08:00",
-    "checked_at": "2027-01-01T12:33:54+08:00",
+    "updated_at": "2027-01-01T13:47:23+08:00",
+    "checked_at": "2027-01-01T13:47:23+08:00",
     "data": [
       {
         "name": "上证指数",
@@ -47,13 +47,13 @@
   },
   "breadth": {
     "status": "ok",
-    "updated_at": "2027-01-01T12:33:59+08:00",
-    "checked_at": "2027-01-01T12:33:59+08:00",
+    "updated_at": "2027-01-01T13:47:28+08:00",
+    "checked_at": "2027-01-01T13:47:28+08:00",
     "data": {
       "scope": "沪深主板（剔除ST及退市风险名称）",
       "stocks_count": 3052,
       "stock_quotes_count": 61,
-      "stock_quotes_updated_at": "2027-01-01T12:34:21+08:00",
+      "stock_quotes_updated_at": "2027-01-01T13:47:53+08:00",
       "stock_quotes_source": "腾讯证券A股行情快照",
       "stock_quotes_type": "免费公共行情快照，可能延迟或限流；非交易所级实时行情",
       "stock_quotes": [
@@ -716,18 +716,18 @@
           "turnover_yuan": 151140000.0
         },
         {
-          "code": "600850",
-          "name": "电科数字",
-          "change_pct": 10.03,
-          "last": 18.65,
-          "turnover_yuan": 634110000.0
-        },
-        {
           "code": "000890",
           "name": "法尔胜",
           "change_pct": 10.03,
           "last": 3.84,
           "turnover_yuan": 68980000.0
+        },
+        {
+          "code": "603993",
+          "name": "洛阳钼业",
+          "change_pct": 10.03,
+          "last": 13.38,
+          "turnover_yuan": 5308860000.0
         }
       ],
       "top_losers": [
@@ -795,8 +795,8 @@
   },
   "sectors": {
     "status": "ok",
-    "updated_at": "2027-01-01T12:34:21+08:00",
-    "checked_at": "2027-01-01T12:34:21+08:00",
+    "updated_at": "2027-01-01T13:47:53+08:00",
+    "checked_at": "2027-01-01T13:47:53+08:00",
     "data": {
       "source": "新浪财经行业板块",
       "method": "按板块涨跌幅排序；非全市场资金净流入排名",
@@ -949,8 +949,8 @@
   },
   "news": {
     "status": "ok",
-    "updated_at": "2027-01-01T12:34:23+08:00",
-    "checked_at": "2027-01-01T12:34:23+08:00",
+    "updated_at": "2027-01-01T13:47:54+08:00",
+    "checked_at": "2027-01-01T13:47:54+08:00",
     "data": {
       "source": "公开RSS订阅",
       "items": [
@@ -1023,5 +1023,5 @@
     "error": null
   },
   "disclaimer": "数据来自免费公共接口与RSS，可能延迟、限流或中断。失败时保留上次成功快照并标记过期；不构成投资建议。",
-  "generated_at": "2027-01-01T12:34:23+08:00"
+  "generated_at": "2027-01-01T13:47:54+08:00"
 }
